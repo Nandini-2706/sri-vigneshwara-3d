@@ -28,7 +28,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'adiyogi-shiva-trishul',
     title: 'Adiyogi / Lord Shiva 3D Bust with Trishul',
     category: 'Devotional & Wall Art',
-    image: '/images/adiyogi-shiva-trishul.jpg',
+    image: './images/adiyogi-shiva-trishul.jpg',
     imagePosition: 'top',
     tagline: 'Matte black Adiyogi bust with golden trident & crescent moon',
     description:
@@ -40,7 +40,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'lord-krishna-wall-mount',
     title: 'Lord Krishna 3D Wall Mount',
     category: 'Devotional & Wall Art',
-    image: '/images/krishna-wall-frame.jpg',
+    image: './images/krishna-wall-frame.jpg',
     imagePosition: 'top',
     tagline: 'Framed 3D relief with peacock feather & golden flute',
     description:
@@ -52,7 +52,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'krishna-led-wall-lamp',
     title: 'Backlit Krishna Wall Lamp Mount',
     category: 'Devotional & Wall Art',
-    image: '/images/krishna-led-wall.jpg',
+    image: './images/krishna-led-wall.jpg',
     imagePosition: 'center',
     tagline: 'Circular matte silhouette with warm golden LED halo',
     description:
@@ -64,7 +64,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'radha-krishna-led',
     title: 'Backlit Radha Krishna Wall Art',
     category: 'Devotional & Wall Art',
-    image: '/images/radha-krishna-led.jpg',
+    image: './images/radha-krishna-led.jpg',
     imagePosition: 'center',
     tagline: 'Glowing circular cutout wall piece',
     description:
@@ -76,7 +76,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'radha-krishna-staircase',
     title: 'Radha Krishna Staircase 3D Wall Decor',
     category: 'Devotional & Wall Art',
-    image: '/images/radha-krishna-staircase.jpg',
+    image: './images/radha-krishna-staircase.jpg',
     imagePosition: 'center',
     tagline: '3D floating steps with door lamp & miniature idols',
     description:
@@ -88,7 +88,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'radha-krishna-wall-collection',
     title: 'Radha Krishna Floating Shelf & Wall Sets',
     category: 'Devotional & Wall Art',
-    image: '/images/radha-krishna-wall-collection.jpg',
+    image: './images/radha-krishna-wall-collection.jpg',
     imagePosition: 'center',
     tagline: 'Wall-mounted shelf & staircase combos',
     description:
@@ -100,7 +100,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'hanuman-meditating-idol',
     title: 'Meditating Lord Hanuman 3D Idol',
     category: 'Devotional & Wall Art',
-    image: '/images/hanuman-meditating-idol.jpg',
+    image: './images/hanuman-meditating-idol.jpg',
     imagePosition: 'top',
     tagline: 'Detailed matte black meditative Hanuman with gada',
     description:
@@ -112,7 +112,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'hanuman-car-dashboard',
     title: 'Car Dashboard Hanuman 3D Idol',
     category: 'Devotional & Wall Art',
-    image: '/images/hanuman-car-dashboard.jpg',
+    image: './images/hanuman-car-dashboard.jpg',
     imagePosition: 'top',
     tagline: 'Compact dashboard edition with open scriptures',
     description:
@@ -124,7 +124,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'balaji-car-dashboard',
     title: 'Lord Venkateswara (Balaji) Dashboard Idol',
     category: 'Devotional & Wall Art',
-    image: '/images/balaji-car-dashboard.jpg',
+    image: './images/balaji-car-dashboard.jpg',
     imagePosition: 'top',
     tagline: 'Intricate Tirupati Balaji bust with Shankha & Chakra',
     description:
@@ -136,7 +136,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'human-bust-half-body',
     title: 'Human 3D Portrait Bust (Half Body)',
     category: 'Human Dolls & Keychains',
-    image: '/images/human-bust-half-body.jpg',
+    image: './images/human-bust-half-body.jpg',
     imagePosition: 'top',
     tagline: 'Lifelike half-body 3D bust sculpted from photos',
     description:
@@ -148,7 +148,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'human-full-body-doll',
     title: 'Custom Human 3D Doll (Full Body)',
     category: 'Human Dolls & Keychains',
-    image: '/images/human-full-body-doll.jpg',
+    image: './images/human-full-body-doll.jpg',
     imagePosition: 'top',
     tagline: 'Lifelike personalized full-body 3D figurine from photos',
     description:
@@ -160,7 +160,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'custom-car-milestone-diorama',
     title: 'Custom Person & Vehicle Milestone Diorama',
     category: 'Human Dolls & Keychains',
-    image: '/images/custom-car-milestone-diorama.jpg',
+    image: './images/custom-car-milestone-diorama.jpg',
     imagePosition: 'center',
     tagline: 'Personalized figurine + custom car with number plate & quote',
     description:
@@ -172,7 +172,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'einstein-bust',
     title: 'Albert Einstein 3D Bust (E = mc²)',
     category: 'Human Dolls & Keychains',
-    image: '/images/einstein-bust.jpg',
+    image: './images/einstein-bust.jpg',
     imagePosition: 'top',
     tagline: 'Collector portrait bust with engraved formula plinth',
     description:
@@ -184,7 +184,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'charlie-chaplin-figurine',
     title: 'Charlie Chaplin 3D Stylized Figurine',
     category: 'Human Dolls & Keychains',
-    image: '/images/charlie-chaplin-figurine.jpg',
+    image: './images/charlie-chaplin-figurine.jpg',
     imagePosition: 'top',
     tagline: 'Classic cinema icon with bowler hat & bamboo cane',
     description:
@@ -196,7 +196,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'couple-miniature-keychain',
     title: 'Custom Couple Miniature 3D Keychain',
     category: 'Human Dolls & Keychains',
-    image: '/images/couple-keychain.jpg',
+    image: './images/couple-keychain.jpg',
     imagePosition: 'top',
     tagline: 'Pocket-sized personalized 3D couple keychains',
     description:
@@ -208,7 +208,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'white-chibi-doll',
     title: 'Custom Chibi Dolls & Unpainted 3D Models',
     category: 'Human Dolls & Keychains',
-    image: '/images/white-chibi-doll.jpg',
+    image: './images/white-chibi-doll.jpg',
     imagePosition: 'top',
     tagline: 'Minimal matte white 3D figurines & DIY sculpts',
     description:
@@ -220,7 +220,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'climber-wall-planters',
     title: 'Climbing Figure Wall Planters',
     category: 'Decor & Organizers',
-    image: '/images/climber-wall-planters.jpg',
+    image: './images/climber-wall-planters.jpg',
     imagePosition: 'center',
     tagline: 'Simple decorative 3D wall planters for succulents',
     description:
@@ -232,7 +232,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'abstract-thinker-decor',
     title: 'Modern Abstract Thinker Sculpture',
     category: 'Decor & Organizers',
-    image: '/images/abstract-thinker-decor.jpg',
+    image: './images/abstract-thinker-decor.jpg',
     imagePosition: 'top',
     tagline: 'Textured stone-finish minimalist desk sculpture',
     description:
@@ -244,7 +244,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'ballerina-holder',
     title: 'Silhouette Jewelry & Key Hanging Stand',
     category: 'Decor & Organizers',
-    image: '/images/ballerina-holder.jpg',
+    image: './images/ballerina-holder.jpg',
     imagePosition: 'center',
     tagline: 'Elegant 3D organizer for chains, bracelets & keys',
     description:
@@ -256,7 +256,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'hand-pen-stand',
     title: '3D Hand Pen Stand & Desk Organizer',
     category: 'Decor & Organizers',
-    image: '/images/hand-pen-stand.jpg',
+    image: './images/hand-pen-stand.jpg',
     imagePosition: 'center',
     tagline: 'Quirky sculpted desk organizer for pens & pencils',
     description:
@@ -268,7 +268,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'archer-incense-holder',
     title: '3D Archer Incense Holder',
     category: 'Decor & Organizers',
-    image: '/images/archer-incense-holder.jpg',
+    image: './images/archer-incense-holder.jpg',
     imagePosition: 'center',
     tagline: 'Hooded warrior figurine holding incense stick as arrow',
     description:
@@ -280,7 +280,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'book-nerd-bookmark',
     title: '3D Book Nerd Glasses Bookmark',
     category: 'Decor & Organizers',
-    image: '/images/book-nerd-bookmark.jpg',
+    image: './images/book-nerd-bookmark.jpg',
     imagePosition: 'center',
     tagline: 'Custom two-tone 3D bookmark with tassel',
     description:
@@ -292,7 +292,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'butterfly-bookmarks',
     title: '3D Butterfly Page-Clip Bookmarks',
     category: 'Decor & Organizers',
-    image: '/images/butterfly-bookmarks.jpg',
+    image: './images/butterfly-bookmarks.jpg',
     imagePosition: 'center',
     tagline: 'Colorful clip-on 3D outline bookmarks',
     description:
@@ -304,7 +304,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: '3d-printer-car-model',
     title: 'Custom 3D Printed Car & Precision Models',
     category: 'Decor & Organizers',
-    image: '/images/3d-printer-car.jpg',
+    image: './images/3d-printer-car.jpg',
     imagePosition: 'center',
     tagline: 'Layer-by-layer 3D machine fabrication of any vehicle or model',
     description:
@@ -316,7 +316,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'sitting-heart-toy',
     title: 'Articulated 3D Sitting Heart Buddy',
     category: 'Toys & Gifts',
-    image: '/images/sitting-heart-toy.jpg',
+    image: './images/sitting-heart-toy.jpg',
     imagePosition: 'center',
     tagline: 'Cute shelf-sitter heart with movable jointed legs',
     description:
@@ -328,7 +328,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'cute-duck-car-ornaments',
     title: 'Cute Duck Car & Screen Ornaments',
     category: 'Toys & Gifts',
-    image: '/images/cute-duck-car-ornaments.jpg',
+    image: './images/cute-duck-car-ornaments.jpg',
     imagePosition: 'center',
     tagline: 'Playful 3D mini ducks for car screens & monitors',
     description:
@@ -340,7 +340,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'cute-bee-toy',
     title: '3D Printed Cute Bee Toy',
     category: 'Toys & Gifts',
-    image: '/images/cute-bee-toy.jpg',
+    image: './images/cute-bee-toy.jpg',
     imagePosition: 'center',
     tagline: 'Textured wings & playful desk buddy',
     description:
@@ -352,7 +352,7 @@ export const SAMPLE_ITEMS: SampleItem[] = [
     id: 'cute-penguin-toy',
     title: '3D Printed Cute Penguin Toy',
     category: 'Toys & Gifts',
-    image: '/images/cute-penguin-toy.jpg',
+    image: './images/cute-penguin-toy.jpg',
     imagePosition: 'center',
     tagline: 'Multi-color rounded penguin figurine',
     description:
