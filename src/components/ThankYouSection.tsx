@@ -57,7 +57,7 @@ export function ThankYouSection({ onOpenIdeaModal, onScrollTop }: ThankYouSectio
         {/* Contact Details Row */}
         <div className="relative z-10 mt-10 grid gap-4 border-t border-stone-100 pt-8 sm:grid-cols-3">
           <a
-            href="tel:+918074903170"
+            href="tel:+91 83328 99544"
             className="flex items-center gap-3 rounded-2xl bg-[#faf9f6] px-4 py-3.5 transition hover:bg-stone-100"
           >
             <Phone className="h-4 w-4 text-amber-800 shrink-0" />
