@@ -86,7 +86,7 @@ export function DashboardSection({ onNavigate, onOpenIdeaModal }: DashboardSecti
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-2xl border border-stone-200/80 bg-stone-100 shadow-sm">
               <img
-                src="/images/3d-printer-car.jpg"
+                src="./images/3d-printer-car.jpg"
                 alt="3D printer crafting a custom miniature car layer by layer"
                 className="aspect-[4/3] w-full object-cover lg:aspect-[4/4]"
               />
